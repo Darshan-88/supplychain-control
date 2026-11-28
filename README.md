@@ -17,4 +17,8 @@ Built a responsive logistics dashboard with derived KPIs, interactive shipment m
 ## Interview points
 Explain client-side state, derived metrics, safe DOM rendering with textContent, localStorage limitations, CSV formula injection mitigation and how a future REST API could replace the demo records.
 
-Deployment: pending verification. Browser interaction tests: pending.
+## Links
+- Production: https://supplychain-control.vercel.app
+- Source: https://github.com/Darshan-88/supplychain-control
+
+Vercel reported READY for the production deployment of the application. Direct public HTTP/browser interaction and responsive layout tests have not been independently verified. Developer footer links confirmed in committed source.
